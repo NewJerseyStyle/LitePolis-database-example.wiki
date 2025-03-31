@@ -103,7 +103,7 @@ if conversation:
 # DatabaseActor.add_user_to_conversation(conversation_id, user_id)
 
 # Get all conversations
-# all_conversations = DatabaseActor.get_all_conversations()
+# all_conversations = DatabaseActor.read_conversations()
 # print(f"All Conversations: {all_conversations}")
 ```
 
